@@ -1,0 +1,191 @@
+# Standup Meeting 1
+
+2023-09-18
+Sprint 1
+
+Meeting duration: 1 hour
+
+## Notes
+
+We've agreed on having meetings every Monday at 3pm
+
+Everyone on the team was present.
+
+We discussed:
+
+- Which project we were going to use.
+- Agreed on doing a finance manager that allows you to split bills.
+- The tech stack we are going to use.
+
+## To do for next meeting
+
+- Setup a discord.
+- Work on the project proposal.
+- Start on the slides of the presentation.
+
+# Standup Meeting 2
+
+2023-09-25
+Sprint 1
+
+Meeting duration: 1 hour
+
+## Assigning Duties
+
+Barbara and Victoria are focusing on front end;
+Mark is a full stack;
+Ethan wants to do more backend;
+Dan is full stack.
+
+Assigned roles, see the sprint one hand in to see who took each role
+
+Can use our weekly meetings to act as a check in. If something is going wrong we can adjust.
+This means we can adjust based on the actual work flow.
+
+Dan will make a empty file structure soon so that when we will start then merges will not make create conflicts
+
+We will make the detailed system design soon to organized with the api requests
+
+- after we have a detailed plan we will start implementing code
+- have a set of standards, once we set this follow it
+
+When we encounter bugs make a separate PR/issue
+2 approvals per PR
+
+Use some kind of linter (prettier) will be used
+
+## Presentation
+
+Presentation takes 10 minutes, 1 member submits the slides
+
+Presentation is on Tuesday Sept. 26
+
+Went through the slides as a group
+
+### Who will read what slides
+
+- Dan: slides 1 - 3
+- Victoria: slides 4 - 6
+- Mark: slides 7 - 8
+- Barbara: slides  - 10
+- Ethan: slides 11 - 13
+
+## TO-DO list
+
+- Mark will upload the notes
+- Victoria will add our logo to the slides and hand it in
+- Upload slides to github
+- Covert all our documents into a pdf
+
+# Standup Meeting 3
+
+2023-10-02
+Sprint 2
+
+Meeting duration: 1 hour
+
+## Attendees
+
+All group members
+
+## Notes
+
+Can start working on features now
+Docker infrastructure set up
+
+test plan is short (still need to create infrastructure for testing locally)
+
+- will need to eventually make tests work with the github actions and CI/CD
+
+Assigning roles to each person
+
+- backend developer
+- frontend developer
+- QA Analyst
+- Security Analyst
+- Backend Test Manager
+- Database Administrator
+- DevOps Manager
+
+See test-plan for distribution of roles
+
+We have 4 weeks to work on this sprint
+
+Sprint 2 evaluation is due in 3 weeks, October 20th.
+
+- Sprint 3 is 4 weeks
+- large portion of the sprints are going to be done in sprint 2 and 3
+
+Regression Tests (Need to run tests that are ran after ever feature is merged)
+
+100% code coverage, need to cover the entirety of the typescript express.JS
+
+Front end testing
+
+- Cypress, swift
+- stub the data and then click on things and verify that the front end flow is correct
+
+Differentiated between front end and back end testing because the jobs are different enough
+
+- Victoria gets front end testing manager
+
+Discussion on padding and specific front end designs. Talked about which design was the nicest to look at.
+
+- Used Figma to create front end prototype
+- Talked about colour choices
+- dark mode only
+- welcome page/sign up page
+- Figma has a function to export code snippits. It can be jank though
+- MaterialUI or charkha UI will probably be the react component libraries used
+
+Some compiling problems
+
+- some node library wasn't loading (ESLint wasn't working)
+- Just run it twice
+
+Sequence Diagram
+
+- Mark can do it
+- create flow of data through the core features
+- sooner rather than later
+- do all 5 sequence diagrams but do the first 3 first so people can get working on that
+
+# Standup Meeting 3
+
+2023-10-09
+Sprint 2
+
+Meeting duration: 1 hour
+
+## Attendees
+
+All group members
+
+## Notes
+
+User management feature. User authentication is done. Tokens are being passed to clients. Middle layer is authenticating those requests. Tests to cover them.
+
+Prisma interface between sql and code. Simplifies the database management. Queries are in prisma. Diagram for db.
+
+Separating work for drawing into designing it and creating a deliverable. Dan will draw the diagrams for the database/information flow.
+
+PR up for frontend stuff. Victoria and Barb working on that. Working on user settings, wants api calls to do that. Setting up table for expenses history. Finishing before test on Thursday.
+
+Users interface: {
+name: string
+security-question: string
+security-answer: string
+token: string
+}
+
+Should we transfer the token to the front end or should we hold it in the middle layer because it does not need to be rendered in the front end.
+
+API is going to be simple enough that it should be very easy understand to know what is going on or which calls are going to return what. Should describe the API enough that the backend and the front end can communicate even if they get out of sync. Reduce the amount of double work and work doubling back we have to do.
+
+API documentation file in the repo. Chuck API documentation in architecture.
+
+Comments on functions. Defining expected behavior of functions so that people know when they call it what are the endpoints that they touch as well as the input and the output of the headers. Comments above functions. Keep this consistent and always comment function headers. JSdoc syntax, extracts all @ params to a html doc. Make sure that PR reviews point out lacks of documentation.
+
+This week completing frontend, CI/CD (backend only). Try to complete this this week if possible. Give a buffer of a few days (or a week) before its done.
+
+PR merges done by Monday (Oct. 16).
