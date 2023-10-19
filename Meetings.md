@@ -203,14 +203,11 @@ All group members
 
 ## Notes
 
-- Victoria is working on expenses and taking it over from Barb
-- is working on integrating it into the app
-- Front end is done
-- delete needs to happen but shouldn't be too much work
-  - just needs to add a button and then hook it up
-
-- Mark working on CD workflow
-- needed to get the secrets from github
+- Ethan finished the express logging and prisma model for our database for all features.
+- Barbara got the initial UI for viewing the expenses and user settings, and is now working on integrating user settings UI with the Express API.
+- Daniel finished express API for auth and expenses with full code coverage, fixed the docker issues, created CI workflow, and sequence diagrams.
+- Victoria finished registration, login, logout in the frontend with full integration, and is now working on the Expenses UI and integration (add, edit, delete, list).
+- Mark is working on CD worfklow to automatically build and publish the Docker images to Docker Hub with GitHub Actions- needs to get the secrets from GitHub
 
 - Need to add a feature, will likely need to add a user story to get full marks
 - Don't need 5 users per feature, so we only have to make a subset of the user stories implemented
@@ -223,6 +220,6 @@ All group members
   - do we need to link issues to the meetings?
   - Reference github issues in the wiki
 
-- When should Dan work on the expenses PR?
+- When should Dan review on the expenses PR?
   - Had to wait to work on it because of overlapping work in the PRs
-  - Since Barbra and Victoria are working on separate things now they can work efficiently
+  - Since Barbara and Victoria are working on separate things now they can work efficiently
