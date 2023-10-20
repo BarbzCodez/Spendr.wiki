@@ -20,7 +20,7 @@ We discussed:
 ## To do for next meeting
 
 - Setup a discord.
-- Work on the project proposal.
+- Work on the project proposal. (https://github.com/BarbzCodez/Spendr/issues/9)
 - Start on the slides of the presentation.
 
 # Standup Meeting 2
@@ -44,9 +44,11 @@ This means we can adjust based on the actual work flow.
 
 Dan will make a empty file structure soon so that when we will start then merges will not make create conflicts
 
-We will make the detailed system design soon to organized with the api requests
+We will make the detailed system design soon to organized with the api requests 
 
 - after we have a detailed plan we will start implementing code
+- (https://github.com/BarbzCodez/Spendr/issues/8)
+- (https://github.com/BarbzCodez/Spendr/issues/2)
 - have a set of standards, once we set this follow it
 
 When we encounter bugs make a separate PR/issue
@@ -92,6 +94,7 @@ All group members
 
 Can start working on features now
 Docker infrastructure set up
+- (https://github.com/BarbzCodez/Spendr/issues/11)
 
 test plan is short (still need to create infrastructure for testing locally)
 
@@ -131,7 +134,7 @@ Differentiated between front end and back end testing because the jobs are diffe
 
 Discussion on padding and specific front end designs. Talked about which design was the nicest to look at.
 
-- Used Figma to create front end prototype
+- Used Figma to create front end prototype, designing for (https://github.com/BarbzCodez/Spendr/issues/22) and (https://github.com/BarbzCodez/Spendr/issues/21)
 - Talked about colour choices
 - dark mode only
 - welcome page/sign up page
