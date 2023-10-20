@@ -166,14 +166,20 @@ All group members
 
 ## Notes
 
-User management feature. User authentication is done. Tokens are being passed to clients. Middle layer is authenticating those requests. Tests to cover them. (https://github.com/BarbzCodez/Spendr/issues/20) (https://github.com/BarbzCodez/Spendr/issues/18)
+User management feature. User authentication is done. Tokens are being passed to clients. Middle layer is authenticating those requests. Tests to cover them. 
+- (https://github.com/BarbzCodez/Spendr/issues/20) 
+- (https://github.com/BarbzCodez/Spendr/issues/18)
 
 Prisma interface between sql and code. Simplifies the database management. Queries are in prisma. Diagram for db.
-(https://github.com/BarbzCodez/Spendr/issues/29)
+ - (https://github.com/BarbzCodez/Spendr/issues/29)
 
-Separating work for drawing into designing it and creating a deliverable. Dan will draw the diagrams for the database/information flow. (https://github.com/BarbzCodez/Spendr/issues/29) 
+Separating work for drawing into designing it and creating a deliverable. Dan will draw the diagrams for the database/information flow. 
+ - (https://github.com/BarbzCodez/Spendr/issues/29) 
 
-PR up for frontend stuff. Victoria and Barb working on that. Working on user settings, wants api calls to do that. Setting up table for expenses history. Finishing before test on Thursday. (https://github.com/BarbzCodez/Spendr/issues/28) (https://github.com/BarbzCodez/Spendr/issues/27) (https://github.com/BarbzCodez/Spendr/issues/26)
+PR up for frontend stuff. Victoria and Barb working on that. Working on user settings, wants api calls to do that. Setting up table for expenses history. Finishing before test on Thursday. 
+ - (https://github.com/BarbzCodez/Spendr/issues/28) 
+ - (https://github.com/BarbzCodez/Spendr/issues/27)
+ - (https://github.com/BarbzCodez/Spendr/issues/26)
 
 Users interface: {
 name: string
