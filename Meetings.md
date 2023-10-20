@@ -150,7 +150,7 @@ Sequence Diagram
 - sooner rather than later
 - do all 5 sequence diagrams but do the first 3 first so people can get working on that
 
-# Standup Meeting 3
+# Standup Meeting 4
 
 2023-10-09
 Sprint 2
@@ -192,7 +192,7 @@ This week completing frontend, CI/CD (backend only). Try to complete this this w
 
 PR merges done by Monday (Oct. 16).
 
-# Standup Meeting 4
+# Standup Meeting 5
 
 2023-10-16
 Sprint 2
