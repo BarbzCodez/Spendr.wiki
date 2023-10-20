@@ -206,7 +206,7 @@ All group members
 - Ethan finished the express logging and prisma model for our database for all features. (https://github.com/BarbzCodez/Spendr/issues/14)
 - Barbara got the initial UI for viewing the expenses and user settings, and is now working on integrating user settings UI with the Express API. 
    - Change Username, Password and Delete account (https://github.com/BarbzCodez/Spendr/issues/23)
-   - History List (Just UI): #pr27
+   - History List (Just UI): (https://github.com/BarbzCodez/Spendr/issues/27)
 - Daniel finished express API for auth and expenses with full code coverage, fixed the docker issues, created CI workflow, and sequence diagrams. 
    - System Design: (https://github.com/BarbzCodez/Spendr/issues/8)
    - CI setup: (https://github.com/BarbzCodez/Spendr/issues/12)
