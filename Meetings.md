@@ -489,7 +489,7 @@ Going over evaluation of other groups presentations
 
 Can move acceptance steps to a separate markdown file to go through when grading.
 
-# Standup Meeting 10
+# Standup Meeting 9
 
 2023-11-13
 Sprint 3
